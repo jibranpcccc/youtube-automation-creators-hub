@@ -1,5 +1,24 @@
 [
   {
+    "title": "r/content_marketing Digital Video Reach",
+    "platform": "Reddit",
+    "category": "Content Marketing",
+    "memberCount": "180,000+ members",
+    "description": "Repurposing video content across TikTok, Reels, Shorts, and building automated video production pipelines.",
+    "joinUrl": "https://www.reddit.com/r/content_marketing/",
+    "tags": [
+      "content",
+      "repurposing",
+      "pipelines",
+      "video"
+    ],
+    "id": "youtube-automation-creators-hub-reddit-10",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-11-29"
+  },
+  {
     "title": "r/Shorts Vertical Video Strategy",
     "platform": "Reddit",
     "category": "YouTube Shorts",
@@ -15,7 +34,7 @@
     "id": "youtube-automation-creators-hub-reddit-9",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-11-26"
   },
   {
@@ -1005,24 +1024,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/content_marketing Digital Video Reach",
-    "platform": "Reddit",
-    "category": "Content Marketing",
-    "memberCount": "180,000+ members",
-    "description": "Repurposing video content across TikTok, Reels, Shorts, and building automated video production pipelines.",
-    "joinUrl": "https://www.reddit.com/r/content_marketing/",
-    "tags": [
-      "content",
-      "repurposing",
-      "pipelines",
-      "video"
-    ],
-    "id": "youtube-automation-creators-hub-reddit-10",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "r/socialmediamarketing Video Distribution",
