@@ -1,5 +1,24 @@
 [
   {
+    "title": "r/passive_income Digital Asset Portfolios",
+    "platform": "Reddit",
+    "category": "Passive Income",
+    "memberCount": "580,000+ members",
+    "description": "Building evergreen cashcow YouTube channel networks that generate consistent monthly Google AdSense revenue.",
+    "joinUrl": "https://www.reddit.com/r/passive_income/",
+    "tags": [
+      "passiveincome",
+      "cashcow",
+      "adsense",
+      "evergreen"
+    ],
+    "id": "youtube-automation-creators-hub-reddit-14",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-07"
+  },
+  {
     "title": "r/smallbusiness Media Companies",
     "platform": "Reddit",
     "category": "Media Business",
@@ -15,7 +34,7 @@
     "id": "youtube-automation-creators-hub-reddit-13",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-06"
   },
   {
@@ -1081,24 +1100,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/passive_income Digital Asset Portfolios",
-    "platform": "Reddit",
-    "category": "Passive Income",
-    "memberCount": "580,000+ members",
-    "description": "Building evergreen cashcow YouTube channel networks that generate consistent monthly Google AdSense revenue.",
-    "joinUrl": "https://www.reddit.com/r/passive_income/",
-    "tags": [
-      "passiveincome",
-      "cashcow",
-      "adsense",
-      "evergreen"
-    ],
-    "id": "youtube-automation-creators-hub-reddit-14",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "r/audioengineering Voice & Audio Quality",
