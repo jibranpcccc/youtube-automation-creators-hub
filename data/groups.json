@@ -1,5 +1,24 @@
 [
   {
+    "title": "r/audioengineering Voice & Audio Quality",
+    "platform": "Reddit",
+    "category": "Audio Engineering",
+    "memberCount": "290,000+ members",
+    "description": "Mastering voiceover audio, EQ curve balancing, noise reduction (iZotope RX), compression, and room acoustics.",
+    "joinUrl": "https://www.reddit.com/r/audioengineering/",
+    "tags": [
+      "audio",
+      "voiceover",
+      "eq",
+      "mastering"
+    ],
+    "id": "youtube-automation-creators-hub-reddit-15",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-08"
+  },
+  {
     "title": "r/passive_income Digital Asset Portfolios",
     "platform": "Reddit",
     "category": "Passive Income",
@@ -15,7 +34,7 @@
     "id": "youtube-automation-creators-hub-reddit-14",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-07"
   },
   {
@@ -1100,24 +1119,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/audioengineering Voice & Audio Quality",
-    "platform": "Reddit",
-    "category": "Audio Engineering",
-    "memberCount": "290,000+ members",
-    "description": "Mastering voiceover audio, EQ curve balancing, noise reduction (iZotope RX), compression, and room acoustics.",
-    "joinUrl": "https://www.reddit.com/r/audioengineering/",
-    "tags": [
-      "audio",
-      "voiceover",
-      "eq",
-      "mastering"
-    ],
-    "id": "youtube-automation-creators-hub-reddit-15",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "YouTube Creators Official Discord",
