@@ -1,5 +1,24 @@
 [
   {
+    "title": "YouTube Growth & Strategy Discord",
+    "platform": "Discord",
+    "category": "Algorithm Strategy",
+    "memberCount": "45,000+ members",
+    "description": "In-depth discussions on algorithmic impressions, browse features vs suggested videos, and thumbnail split-tests.",
+    "joinUrl": "https://discord.gg/youtube",
+    "tags": [
+      "youtube",
+      "discord",
+      "algorithm",
+      "browse"
+    ],
+    "id": "youtube-automation-creators-hub-discord-18",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-14"
+  },
+  {
     "title": "Video Editors Global Discord Server",
     "platform": "Discord",
     "category": "Editor Lounge",
@@ -15,7 +34,7 @@
     "id": "youtube-automation-creators-hub-discord-17",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-10"
   },
   {
@@ -1157,24 +1176,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "YouTube Growth & Strategy Discord",
-    "platform": "Discord",
-    "category": "Algorithm Strategy",
-    "memberCount": "45,000+ members",
-    "description": "In-depth discussions on algorithmic impressions, browse features vs suggested videos, and thumbnail split-tests.",
-    "joinUrl": "https://discord.gg/youtube",
-    "tags": [
-      "youtube",
-      "discord",
-      "algorithm",
-      "browse"
-    ],
-    "id": "youtube-automation-creators-hub-discord-18",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "Faceless Creators Community Discord",
