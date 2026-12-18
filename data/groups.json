@@ -1,5 +1,24 @@
 [
   {
+    "title": "Faceless Creators Community Discord",
+    "platform": "Discord",
+    "category": "Automation Hub",
+    "memberCount": "38,000+ members",
+    "description": "Server dedicated to faceless channels, automated scripting tools, elevenlabs voice pipelines, and niche CPM tiers.",
+    "joinUrl": "https://discord.gg/faceless",
+    "tags": [
+      "faceless",
+      "discord",
+      "voiceovers",
+      "automation"
+    ],
+    "id": "youtube-automation-creators-hub-discord-19",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "title": "YouTube Growth & Strategy Discord",
     "platform": "Discord",
     "category": "Algorithm Strategy",
@@ -15,7 +34,7 @@
     "id": "youtube-automation-creators-hub-discord-18",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14"
   },
   {
@@ -1176,24 +1195,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "Faceless Creators Community Discord",
-    "platform": "Discord",
-    "category": "Automation Hub",
-    "memberCount": "38,000+ members",
-    "description": "Server dedicated to faceless channels, automated scripting tools, elevenlabs voice pipelines, and niche CPM tiers.",
-    "joinUrl": "https://discord.gg/faceless",
-    "tags": [
-      "faceless",
-      "discord",
-      "voiceovers",
-      "automation"
-    ],
-    "id": "youtube-automation-creators-hub-discord-19",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "Premiere & AfterEffects Pro Discord",
