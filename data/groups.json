@@ -1,5 +1,24 @@
 [
   {
+    "title": "Premiere & AfterEffects Pro Discord",
+    "platform": "Discord",
+    "category": "Adobe Specialists",
+    "memberCount": "42,000+ members",
+    "description": "Motion graphics templates, script automation (ExtendScript), render farm setups, and asset libraries.",
+    "joinUrl": "https://discord.gg/editing",
+    "tags": [
+      "editing",
+      "discord",
+      "premiere",
+      "aftereffects"
+    ],
+    "id": "youtube-automation-creators-hub-discord-20",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-21"
+  },
+  {
     "title": "Faceless Creators Community Discord",
     "platform": "Discord",
     "category": "Automation Hub",
@@ -15,7 +34,7 @@
     "id": "youtube-automation-creators-hub-discord-19",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-18"
   },
   {
@@ -1195,24 +1214,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "Premiere & AfterEffects Pro Discord",
-    "platform": "Discord",
-    "category": "Adobe Specialists",
-    "memberCount": "42,000+ members",
-    "description": "Motion graphics templates, script automation (ExtendScript), render farm setups, and asset libraries.",
-    "joinUrl": "https://discord.gg/editing",
-    "tags": [
-      "editing",
-      "discord",
-      "premiere",
-      "aftereffects"
-    ],
-    "id": "youtube-automation-creators-hub-discord-20",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "Faceless YouTube Channels Telegram",
