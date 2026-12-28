@@ -1,5 +1,24 @@
 [
   {
+    "title": "Viral Shorts & Video AI Telegram",
+    "platform": "Telegram",
+    "category": "Shorts Virality",
+    "memberCount": "68,000+ members",
+    "description": "Curated viral shorts hooks, AI B-roll generation workflows, automated captions, and monetization metrics.",
+    "joinUrl": "https://t.me/viralshorts",
+    "tags": [
+      "viralshorts",
+      "telegram",
+      "hooks",
+      "broll"
+    ],
+    "id": "youtube-automation-creators-hub-telegram-23",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-28"
+  },
+  {
     "title": "YouTube Cashcow Automation Telegram",
     "platform": "Telegram",
     "category": "Production Pipelines",
@@ -15,7 +34,7 @@
     "id": "youtube-automation-creators-hub-telegram-22",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-26"
   },
   {
@@ -1252,24 +1271,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "Viral Shorts & Video AI Telegram",
-    "platform": "Telegram",
-    "category": "Shorts Virality",
-    "memberCount": "68,000+ members",
-    "description": "Curated viral shorts hooks, AI B-roll generation workflows, automated captions, and monetization metrics.",
-    "joinUrl": "https://t.me/viralshorts",
-    "tags": [
-      "viralshorts",
-      "telegram",
-      "hooks",
-      "broll"
-    ],
-    "id": "youtube-automation-creators-hub-telegram-23",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "High CTR Thumbnails Channel Telegram",
