@@ -1,5 +1,24 @@
 [
   {
+    "title": "High CTR Thumbnails Channel Telegram",
+    "platform": "Telegram",
+    "category": "Thumbnail Design",
+    "memberCount": "48,000+ members",
+    "description": "Daily thumbnail tear-downs, typography rules, color contrast psychology, and 12%+ CTR case studies.",
+    "joinUrl": "https://t.me/highctrthumbnails",
+    "tags": [
+      "thumbnails",
+      "telegram",
+      "ctr",
+      "design"
+    ],
+    "id": "youtube-automation-creators-hub-telegram-24",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-29"
+  },
+  {
     "title": "Viral Shorts & Video AI Telegram",
     "platform": "Telegram",
     "category": "Shorts Virality",
@@ -15,7 +34,7 @@
     "id": "youtube-automation-creators-hub-telegram-23",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-28"
   },
   {
@@ -1271,24 +1290,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "High CTR Thumbnails Channel Telegram",
-    "platform": "Telegram",
-    "category": "Thumbnail Design",
-    "memberCount": "48,000+ members",
-    "description": "Daily thumbnail tear-downs, typography rules, color contrast psychology, and 12%+ CTR case studies.",
-    "joinUrl": "https://t.me/highctrthumbnails",
-    "tags": [
-      "thumbnails",
-      "telegram",
-      "ctr",
-      "design"
-    ],
-    "id": "youtube-automation-creators-hub-telegram-24",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "Video AI & Editing Tools Telegram",
