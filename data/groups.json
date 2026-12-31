@@ -1,5 +1,24 @@
 [
   {
+    "title": "Video AI & Editing Tools Telegram",
+    "platform": "Telegram",
+    "category": "Creator Tooling",
+    "memberCount": "58,000+ members",
+    "description": "Updates on AI video tools (Runway, Midjourney, ElevenLabs, Topaz Video AI) and ethical creator workflows.",
+    "joinUrl": "https://t.me/videoaitools",
+    "tags": [
+      "videoai",
+      "telegram",
+      "elevenlabs",
+      "runway"
+    ],
+    "id": "youtube-automation-creators-hub-telegram-25",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-31"
+  },
+  {
     "title": "High CTR Thumbnails Channel Telegram",
     "platform": "Telegram",
     "category": "Thumbnail Design",
@@ -15,7 +34,7 @@
     "id": "youtube-automation-creators-hub-telegram-24",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-29"
   },
   {
@@ -1290,24 +1309,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "Video AI & Editing Tools Telegram",
-    "platform": "Telegram",
-    "category": "Creator Tooling",
-    "memberCount": "58,000+ members",
-    "description": "Updates on AI video tools (Runway, Midjourney, ElevenLabs, Topaz Video AI) and ethical creator workflows.",
-    "joinUrl": "https://t.me/videoaitools",
-    "tags": [
-      "videoai",
-      "telegram",
-      "elevenlabs",
-      "runway"
-    ],
-    "id": "youtube-automation-creators-hub-telegram-25",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "r/animation Motion & Storytelling",
