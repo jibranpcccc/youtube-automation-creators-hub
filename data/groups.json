@@ -1,5 +1,24 @@
 [
   {
+    "title": "r/animation Motion & Storytelling",
+    "platform": "Reddit",
+    "category": "Animation",
+    "memberCount": "320,000+ members",
+    "description": "2D and 3D character animation, keyframing, timing principles, and animated explainer channel production.",
+    "joinUrl": "https://www.reddit.com/r/animation/",
+    "tags": [
+      "animation",
+      "2d",
+      "3d",
+      "storytelling"
+    ],
+    "id": "youtube-automation-creators-hub-reddit-26",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "title": "Video AI & Editing Tools Telegram",
     "platform": "Telegram",
     "category": "Creator Tooling",
@@ -15,7 +34,7 @@
     "id": "youtube-automation-creators-hub-telegram-25",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -1309,24 +1328,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/animation Motion & Storytelling",
-    "platform": "Reddit",
-    "category": "Animation",
-    "memberCount": "320,000+ members",
-    "description": "2D and 3D character animation, keyframing, timing principles, and animated explainer channel production.",
-    "joinUrl": "https://www.reddit.com/r/animation/",
-    "tags": [
-      "animation",
-      "2d",
-      "3d",
-      "storytelling"
-    ],
-    "id": "youtube-automation-creators-hub-reddit-26",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "r/Filmmakers Production Standards",
